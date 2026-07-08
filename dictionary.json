@@ -1,0 +1,19 @@
+{
+    "kamus": [
+        {"indonesia": "MAKAN",   "daerah": "NGANRE"},
+        {"indonesia": "MINUM",   "daerah": "NGINUNG"},
+        {"indonesia": "TIDUR",   "daerah": "TINRO"},
+        {"indonesia": "RUMAH",   "daerah": "BALLA"},
+        {"indonesia": "SENDAL",  "daerah" : "SANDALA"},
+        {"indonesia": "PERGI",   "daerah": "LAMPA"},
+        {"indonesia": "DATANG",  "daerah": "RIE"},
+        {"indonesia": "AYAH",    "daerah": "BAPA"},
+        {"indonesia": "IBU",     "daerah": "AMMA"},
+        {"indonesia": "TEMAN",   "daerah": "URANG"},
+        {"indonesia": "BUKU",    "daerah": "BO'BO"},
+        {"indonesia": "AIR",     "daerah": "ERE"},
+        {"indonesia": "KELAPA",  "daerah": "KALUKU"},
+        {"indonesia": "IKAN",    "daerah": "JUKU"},
+        {"indonesia": "PISANG",  "daerah": "LOKA"}
+    ]
+}
